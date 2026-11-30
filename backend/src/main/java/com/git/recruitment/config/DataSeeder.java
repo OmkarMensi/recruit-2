@@ -12,8 +12,8 @@ import org.springframework.stereotype.Component;
 @RequiredArgsConstructor
 @Slf4j
 public class DataSeeder implements CommandLineRunner {
-    private static final String DEFAULT_ADMIN_EMAIL = "omkar@students.git.edu";
-    private static final String LEGACY_ADMIN_EMAIL = "omkar@students.git.edu";
+    private static final String DEFAULT_ADMIN_EMAIL = "veer@students.git.edu";
+    private static final String LEGACY_ADMIN_EMAIL = "veer@students.git.edu";
     private static final String DEFAULT_ADMIN_PASSWORD = "123";
 
     private final UserRepository userRepository;
